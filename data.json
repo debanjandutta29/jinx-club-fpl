@@ -3,7 +3,7 @@
   "league_name": "Champions League 7.0",
   "gameweek": 18,
   "gameweek_name": "Gameweek 18",
-  "updated_at": "2026-12-31 09:20 UTC",
+  "updated_at": "2027-01-01 09:42 UTC",
   "source": "Fantasy Premier League public API",
   "standings": [
     {
@@ -186,12 +186,12 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/7544745/c841b9e4-bb33-4d73-b5d6-ac9d5832473c.png",
       "entry": 6936185,
       "entry_name": "ha ha ha FC",
-      "event_total": 82,
+      "event_total": 84,
       "last_rank": 16,
       "player_name": "Santanu Mondal",
       "rank": 17,
       "rank_sort": 17,
-      "total": 1137
+      "total": 1139
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/21252/cfd41188-e712-4e9c-aa3f-499c7eebcb2a.png",
@@ -263,12 +263,34 @@
       "club_badge_src": null,
       "entry": 404489,
       "entry_name": "Chicken Filet Mateta",
-      "event_total": 78,
+      "event_total": 79,
       "last_rank": 28,
       "player_name": "Sayan Mazumder",
       "rank": 24,
       "rank_sort": 24,
-      "total": 1118
+      "total": 1119
+    },
+    {
+      "club_badge_src": null,
+      "entry": 7125106,
+      "entry_name": "XI Segment Decoders",
+      "event_total": 64,
+      "last_rank": 19,
+      "player_name": "Rahul Sarkar",
+      "rank": 25,
+      "rank_sort": 25,
+      "total": 1116
+    },
+    {
+      "club_badge_src": null,
+      "entry": 3850650,
+      "entry_name": "Goragacha Lions",
+      "event_total": 68,
+      "last_rank": 23,
+      "player_name": "Souvik Banerjee",
+      "rank": 26,
+      "rank_sort": 26,
+      "total": 1115
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/377454/e73f2bae-3a01-471e-a5b8-20dcea6c9b80.png",
@@ -277,8 +299,8 @@
       "event_total": 73,
       "last_rank": 27,
       "player_name": "Sayan Sarkar",
-      "rank": 25,
-      "rank_sort": 25,
+      "rank": 27,
+      "rank_sort": 27,
       "total": 1114
     },
     {
@@ -288,31 +310,9 @@
       "event_total": 97,
       "last_rank": 34,
       "player_name": "Rishav Ghosh",
-      "rank": 26,
-      "rank_sort": 26,
-      "total": 1110
-    },
-    {
-      "club_badge_src": null,
-      "entry": 7125106,
-      "entry_name": "XI Segment Decoders",
-      "event_total": 58,
-      "last_rank": 19,
-      "player_name": "Rahul Sarkar",
-      "rank": 27,
-      "rank_sort": 27,
-      "total": 1110
-    },
-    {
-      "club_badge_src": null,
-      "entry": 3850650,
-      "entry_name": "Goragacha Lions",
-      "event_total": 61,
-      "last_rank": 23,
-      "player_name": "Souvik Banerjee",
       "rank": 28,
       "rank_sort": 28,
-      "total": 1108
+      "total": 1110
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/7677345/406cc112-81cd-468c-86d8-266e1afd05c0.png",
@@ -373,12 +373,23 @@
       "club_badge_src": null,
       "entry": 33147,
       "entry_name": "Fc Palme(i)r(as)",
-      "event_total": 35,
+      "event_total": 37,
       "last_rank": 25,
       "player_name": "Saibal Santra",
       "rank": 34,
       "rank_sort": 34,
-      "total": 1075
+      "total": 1077
+    },
+    {
+      "club_badge_src": null,
+      "entry": 4048700,
+      "entry_name": "Soumak11",
+      "event_total": 86,
+      "last_rank": 40,
+      "player_name": "Soumak Tapadar",
+      "rank": 35,
+      "rank_sort": 35,
+      "total": 1072
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1140541/a32f01f5-2352-4944-bf45-ccec02b59b52.png",
@@ -387,9 +398,20 @@
       "event_total": 58,
       "last_rank": 35,
       "player_name": "Nirjhar Samanta",
-      "rank": 35,
-      "rank_sort": 35,
+      "rank": 36,
+      "rank_sort": 36,
       "total": 1070
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6547253/b6f495e7-7786-4454-8a99-dd8730c80324.png",
+      "entry": 5820548,
+      "entry_name": "Behala Brawlers",
+      "event_total": 45,
+      "last_rank": 33,
+      "player_name": "Sayantan Mitra",
+      "rank": 37,
+      "rank_sort": 37,
+      "total": 1064
     },
     {
       "club_badge_src": null,
@@ -398,19 +420,8 @@
       "event_total": 71,
       "last_rank": 38,
       "player_name": "Nilanta Roy",
-      "rank": 36,
-      "rank_sort": 36,
-      "total": 1062
-    },
-    {
-      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6547253/b6f495e7-7786-4454-8a99-dd8730c80324.png",
-      "entry": 5820548,
-      "entry_name": "Behala Brawlers",
-      "event_total": 43,
-      "last_rank": 33,
-      "player_name": "Sayantan Mitra",
-      "rank": 37,
-      "rank_sort": 37,
+      "rank": 38,
+      "rank_sort": 38,
       "total": 1062
     },
     {
@@ -420,8 +431,8 @@
       "event_total": 61,
       "last_rank": 36,
       "player_name": "Subhadeep Das",
-      "rank": 38,
-      "rank_sort": 38,
+      "rank": 39,
+      "rank_sort": 39,
       "total": 1059
     },
     {
@@ -431,42 +442,31 @@
       "event_total": 61,
       "last_rank": 37,
       "player_name": "Adrik Banerjee",
-      "rank": 39,
-      "rank_sort": 39,
-      "total": 1056
-    },
-    {
-      "club_badge_src": null,
-      "entry": 4048700,
-      "entry_name": "Soumak11",
-      "event_total": 69,
-      "last_rank": 40,
-      "player_name": "Soumak Tapadar",
       "rank": 40,
       "rank_sort": 40,
-      "total": 1055
+      "total": 1056
     },
     {
       "club_badge_src": null,
       "entry": 1787799,
       "entry_name": "Rajhaka10",
-      "event_total": 53,
+      "event_total": 56,
       "last_rank": 39,
       "player_name": "Purbayan Gupta",
       "rank": 41,
       "rank_sort": 41,
-      "total": 1037
+      "total": 1040
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1452841/a09416cd-828a-443a-a9d3-bc10e9d39926.png",
       "entry": 1452841,
       "entry_name": "ChelseaBoyez",
-      "event_total": 50,
+      "event_total": 51,
       "last_rank": 41,
       "player_name": "anirban bhattacharjee",
       "rank": 42,
       "rank_sort": 42,
-      "total": 1035
+      "total": 1036
     },
     {
       "club_badge_src": null,
@@ -483,12 +483,12 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5077734/fc210f70-1290-48ec-93a0-770cfbab073b.png",
       "entry": 5077734,
       "entry_name": "Raju's XI",
-      "event_total": 45,
+      "event_total": 46,
       "last_rank": 44,
       "player_name": "Abhinaba Roy",
       "rank": 44,
       "rank_sort": 44,
-      "total": 964
+      "total": 965
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/16256/6fe93974-3982-4185-93c3-298618e813cf.png",
@@ -505,12 +505,12 @@
       "club_badge_src": null,
       "entry": 8205568,
       "entry_name": "Faltu Team",
-      "event_total": 28,
+      "event_total": 33,
       "last_rank": 46,
       "player_name": "Somraj Ganguly",
       "rank": 46,
       "rank_sort": 46,
-      "total": 776
+      "total": 781
     }
   ]
 }
